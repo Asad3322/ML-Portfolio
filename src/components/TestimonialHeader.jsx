@@ -15,25 +15,25 @@ import Client4 from "../components/assets/Client4.jpg";
 
 const testimonials = [
   {
-    text: "Brandon is an exceptional developer. He delivered our project ahead of schedule and implemented complex features with ease. His MERN stack expertise really shows in the quality of his work.",
+    text: "John is an exceptional developer. He delivered our project ahead of schedule and implemented complex features with ease. His MERN stack expertise really shows in the quality of his work.",
     name: "Saul Goodman",
     role: "CEO & Founder",
     img: Client1,
   },
   {
-    text: "Working with Brandon was a great experience. His problem-solving skills and creative approach helped us transform our design ideas into a beautiful, functional web application.",
+    text: "Working with John was a great experience. His problem-solving skills and creative approach helped us transform our design ideas into a beautiful, functional web application.",
     name: "Sara Wilsson",
     role: "Designer",
     img: Client2,
   },
   {
-    text: "I was impressed by Brandon’s ability to understand business needs and translate them into effective technical solutions. His work boosted our online store’s performance significantly.",
+    text: "I was impressed by john’s ability to understand business needs and translate them into effective technical solutions. His work boosted our online store’s performance significantly.",
     name: "Jena Karlis",
     role: "Store Owner",
     img: Client3,
   },
   {
-    text: "Brandon is reliable, professional, and highly skilled. As a freelancer, I admire his passion for learning new technologies and delivering clean, scalable solutions.",
+    text: "John is reliable, professional, and highly skilled. As a freelancer, I admire his passion for learning new technologies and delivering clean, scalable solutions.",
     name: "Matt Brandon",
     role: "Freelancer",
     img: Client4,

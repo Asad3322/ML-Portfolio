@@ -34,10 +34,12 @@ const Navbar = () => {
 
         {/* Social Icons (hidden on mobile) */}
         <div className="header-social-links d-flex align-items-center">
-          <a href="https://twitter.com" className="twitter px-2"><i className="bi bi-twitter"></i></a>
-          <a href="https://facebook.com" className="facebook px-2"><i className="bi bi-facebook"></i></a>
-          <a href="https://instagram.com" className="instagram px-2"><i className="bi bi-instagram"></i></a>
-          <a href="https://linkedin.com" className="linkedin px-2"><i className="bi bi-linkedin"></i></a>
+          <a href="https://linkedin.com" className="linkedin px-2">
+            <i className="bi bi-linkedin"></i>
+          </a>
+          <a href="https://github.com" className="github px-2">
+            <i className="bi bi-github"></i>
+          </a>
         </div>
       </div>
     </header>

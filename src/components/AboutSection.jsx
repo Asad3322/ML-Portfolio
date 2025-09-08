@@ -3,7 +3,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "./AboutSection.css";
-import profileImage from "../components/assets/image.jpg";
 
 const AboutSection = () => {
   useEffect(() => {
@@ -40,10 +39,11 @@ const AboutSection = () => {
   return (
     <section className="about-section">
       <div className="about-intro">
+        {/* Only the text left column */}
         <div className="about-left">
           <span className="eyebrow">Hello there</span>
           <h2 className="headline">
-            Hi, I'm Brandon - a calm-minded creative developer crafting serene
+            Hi, I'm John - a calm-minded creative developer crafting serene
             digital journeys
           </h2>
           <p className="lead">
@@ -61,16 +61,6 @@ const AboutSection = () => {
             intelligent systems to build innovative, future-ready solutions that
             empower businesses and users alike.
           </p>
-        </div>
-
-        <div className="about-right">
-          <figure className="profile-figure">
-            <img
-              src={profileImage}
-              alt="Brandon Portrait"
-              className="profile-photo"
-            />
-          </figure>
         </div>
       </div>
 

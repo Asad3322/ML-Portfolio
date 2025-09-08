@@ -4,7 +4,6 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./Hero.css";
-import image from "../components/assets/image.jpg";
 
 const Hero = () => {
   const typedRef = useRef(null);
@@ -17,7 +16,7 @@ const Hero = () => {
         "UI/UX Designer",
         "Web Developer",
         "Digital Artist",
-        "Brand Strategist",
+        "Machine Learning Engineer",
       ],
       typeSpeed: 60,
       backSpeed: 40,
@@ -31,12 +30,12 @@ const Hero = () => {
   return (
     <section className="hero py-5">
       <div className="container">
-        <div className="row gy-4 align-items-center">
-          {/* Left column - Text */}
-          <div className="col-lg-6 order-2 order-lg-1">
+        <div className="row gy-4 justify-content-center">
+          {/* Single column - Text only */}
+          <div className="col-lg-8 text-center">
             <div className="hero-content">
               <h1 data-aos="fade-up" data-aos-delay="200">
-                Hello, I'm <span className="highlight">Brandon Johnson</span>
+                Hello, I'm <span className="highlight">John</span>
               </h1>
 
               <h2 data-aos="fade-up" data-aos-delay="300">
@@ -47,7 +46,7 @@ const Hero = () => {
                 A passionate developer specializing in the MERN stack and
                 Machine Learning, focused on creating modern, scalable, and
                 intelligent applications. Skilled in building responsive web
-                solutions with React, Node.js, Express, and MongoDB
+                solutions with React, Node.js, Express, and MongoDB.
               </p>
 
               <div
@@ -64,7 +63,7 @@ const Hero = () => {
               </div>
 
               <div
-                className="social-links mt-4 d-flex gap-3"
+                className="social-links mt-4 d-flex gap-3 justify-content-center"
                 data-aos="fade-up"
                 data-aos-delay="600"
               >
@@ -96,48 +95,6 @@ const Hero = () => {
                 >
                   <i className="bi bi-dribbble"></i>
                 </a>
-              </div>
-            </div>
-          </div>
-
-          {/* Right column - Image + Floating Elements */}
-          <div className="col-lg-6 order-1 order-lg-2">
-            <div
-              className="hero-image text-center position-relative"
-              data-aos="zoom-in"
-              data-aos-delay="300"
-            >
-              <img
-                src={image}
-                alt="Brandon Johnson"
-                className="img-fluid hero-img d-block mx-auto"
-              />
-
-              <div className="floating-elements">
-                <div
-                  className="floating-card design"
-                  data-aos="fade-left"
-                  data-aos-delay="700"
-                >
-                  <i className="bi bi-palette"></i>
-                  <span>Design</span>
-                </div>
-                <div
-                  className="floating-card code"
-                  data-aos="fade-right"
-                  data-aos-delay="800"
-                >
-                  <i className="bi bi-code-slash"></i>
-                  <span>Code</span>
-                </div>
-                <div
-                  className="floating-card develop"
-                  data-aos="fade-up"
-                  data-aos-delay="900"
-                >
-                  <i className="bi bi-laptop"></i>
-                  <span>Develop</span>
-                </div>
               </div>
             </div>
           </div>

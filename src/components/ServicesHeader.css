@@ -59,10 +59,12 @@
 }
 
 /* Icon Circle */
+/* Icon Circle */
 .service-icon {
   width: 70px;
   height: 70px;
-  background: linear-gradient(135deg, #ff6b6b, #4f46e5);
+  /* Updated gradient to sky blue shades */
+  background: linear-gradient(135deg, #56CCF2, #2F80ED);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -72,6 +74,7 @@
   color: #fff;
   transition: all 0.4s ease;
 }
+
 
 .service-item:hover .service-icon {
   transform: scale(1.2);
@@ -87,7 +90,7 @@
 }
 
 .service-item:hover .service-content h3 {
-  color: #ff6b6b;
+  color: skyblue;
 }
 
 /* Card Description */
