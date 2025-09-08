@@ -62,18 +62,12 @@ const Hero = () => {
                 </a>
               </div>
 
+              {/* Social Links - Only LinkedIn & GitHub */}
               <div
                 className="social-links mt-4 d-flex gap-3 justify-content-center"
                 data-aos="fade-up"
                 data-aos-delay="600"
               >
-                <a
-                  href="https://twitter.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i className="bi bi-twitter"></i>
-                </a>
                 <a
                   href="https://linkedin.com"
                   target="_blank"
@@ -87,13 +81,6 @@ const Hero = () => {
                   rel="noopener noreferrer"
                 >
                   <i className="bi bi-github"></i>
-                </a>
-                <a
-                  href="https://dribbble.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <i className="bi bi-dribbble"></i>
                 </a>
               </div>
             </div>
