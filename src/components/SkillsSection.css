@@ -1,0 +1,147 @@
+/* Skills Section */
+.skills-section {
+  background-color: #0b1526;
+  padding: 70px 20px;
+  color: #e7f2f7;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: #e7f2f7;
+}
+
+.section-title p {
+  max-width: 650px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #a0bcd0;
+}
+
+/* Skill Box */
+.skill-box {
+  background: #111c2e;
+  padding: 18px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  min-height: 160px;
+}
+
+.skill-box h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #ff4757;
+}
+
+.skill-box p {
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+  color: #d0dbe6;
+}
+
+.skill-box span {
+  font-weight: 600;
+  color: #e7f2f7;
+  margin-bottom: 6px;
+}
+
+/* Progress bar */
+.progress {
+  background: #1c2b45;
+  border-radius: 20px;
+  height: 8px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, #ff4757, #ff6b81);
+  border-radius: 20px;
+  transition: width 1s ease-in-out;
+}
+
+/* Hover Effect */
+.skill-box:hover {
+  transform: translateY(-5px);
+  background: #16263d;
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* ===================== */
+/* Stats Section Styling */
+/* ===================== */
+.stats-section {
+  background: #0a192f;
+  color: #e7f2f7;
+  padding: 70px 20px;
+}
+
+/* Avatars */
+.avatars img {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #fff;
+  margin-left: -15px;
+  transition: transform 0.3s ease;
+}
+.avatars img:first-child {
+  margin-left: 0;
+}
+.avatars img:hover {
+  transform: scale(1.1);
+  z-index: 2;
+}
+
+/* Counter Boxes */
+.counter-box {
+  background: #111c2e;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.25);
+}
+.counter-box:hover {
+  background: #16263d;
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.35);
+}
+.counter-box i {
+  font-size: 2rem;
+  color: #ff4757;
+  margin-bottom: 10px;
+  display: block;
+}
+.counter-box h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0;
+  color: #fff;
+}
+.counter-box p {
+  margin-top: 5px;
+  font-size: 0.95rem;
+  color: #a0bcd0;
+  font-weight: 500;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .section-title h1 {
+    font-size: 2rem;
+  }
+  .counter-box h2 {
+    font-size: 1.6rem;
+  }
+  .avatars img {
+    width: 50px;
+    height: 50px;
+  }
+}

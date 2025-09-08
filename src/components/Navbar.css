@@ -1,0 +1,108 @@
+/* Navbar background */
+.header {
+  background-color: #0b1526; /* blueish black */
+  padding: 15px 0;
+  z-index: 1000;
+  position: sticky;
+  top: 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Default nav links (desktop) */
+.navmenu ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navmenu ul li a {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s;
+  padding: 8px 12px;
+}
+
+/* Active + hover link color */
+.navmenu ul li a.active,
+.navmenu ul li a:hover {
+  color: #0dcaf0;
+}
+
+/* Underline effect */
+.navmenu ul li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: #0dcaf0;
+  transition: width 0.3s ease;
+}
+
+.navmenu ul li a:hover::after,
+.navmenu ul li a.active::after {
+  width: 100%;
+}
+
+/* Social icons */
+.header-social-links a {
+  color: #ffffff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.header-social-links a:hover {
+  color: #0dcaf0;
+}
+
+/* Mobile nav toggle button */
+.mobile-nav-toggle {
+  font-size: 28px;
+  color: #ffffff;
+  cursor: pointer;
+  display: none; /* hidden on desktop */
+  z-index: 1100; /* keep above menu */
+}
+
+/* ------------------ */
+/* MOBILE STYLES */
+/* ------------------ */
+@media (max-width: 991px) {
+  .navmenu ul {
+    flex-direction: column;
+    position: fixed;
+    top: 0;
+    right: -100%; /* hidden by default */
+    width: 100%;  /* full width */
+    height: 100vh;
+    background: #0b1526;
+    transition: right 0.3s ease;
+    gap: 25px;
+
+    /* Centering all links */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  /* When menuOpen = true (class .open) */
+  .navmenu.open ul {
+    right: 0;
+  }
+
+  /* Show hamburger on mobile */
+  .mobile-nav-toggle {
+    display: block;
+    z-index: 1100;
+  }
+
+  /* Hide social links inside header on mobile */
+  .header-social-links {
+    display: none;
+  }
+}

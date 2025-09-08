@@ -1,0 +1,53 @@
+.footer {
+  background: #0b1526; /* dark background */
+  color: #fff;
+  padding: 30px 0;
+  font-family: Roboto, system-ui, -apple-system;
+}
+
+.footer a {
+  color: #0dcaf0; /* cyan accent */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.footer .copyright p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.footer .sitename {
+  color: #0dcaf0;
+}
+
+.footer .social-links {
+  margin-top: 10px;
+}
+
+.footer .social-links a {
+  font-size: 20px;
+  margin: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  background: #141f26;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.footer .social-links a:hover {
+  background: #0dcaf0;
+  color: #0b1526;
+}
+.footer-line {
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin: 20px auto;
+  width: 100%;
+}
+

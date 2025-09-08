@@ -1,0 +1,126 @@
+/* Section background and padding */
+.testimonial-section {
+  background-color: #0b1526;
+  color: #e7f2f7;
+  padding: 80px 20px;
+}
+
+/* Section Title */
+.section-title h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+  color: white
+}
+
+.section-title p {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  color: #a0bcd0;
+}
+
+/* Swiper Slide */
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Testimonial Box */
+.testimonial-content {
+  background: #111c2e;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.testimonial-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #d0dbe6;
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.testimonial-content .quote-icon-left,
+.testimonial-content .quote-icon-right {
+  font-size: 1.5rem;
+  color: #ff4757;
+}
+
+.testimonial-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ff6b81;
+  margin-bottom: 5px;
+}
+
+.testimonial-content h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #a0bcd0;
+  margin-bottom: 10px;
+}
+
+/* Stars */
+.stars {
+  display: flex;
+}
+
+.stars i {
+  color: #ffcc00;
+  margin-right: 4px;
+  font-size: 1rem;
+}
+
+/* Testimonial Image */
+.testimonial-img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #ff4757;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Swiper pagination */
+.swiper-pagination-bullet {
+  background: #ff6b81;
+  opacity: 0.8;
+}
+
+.swiper-pagination-bullet-active {
+  background: #ff4757;
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .testimonial-content {
+    text-align: center;
+  }
+  .testimonial-img {
+    margin: 20px auto 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .testimonial-content {
+    padding: 20px 15px;
+  }
+  .section-title h2 {
+    font-size: 2rem;
+  }
+}
