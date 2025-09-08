@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/ML-Portfolio/static/css/main.57b52261.css",
+    "main.js": "/ML-Portfolio/static/js/main.0746fa31.js",
+    "static/js/453.438d9e50.chunk.js": "/ML-Portfolio/static/js/453.438d9e50.chunk.js",
+    "static/media/Task manager app.jpg": "/ML-Portfolio/static/media/Task manager app.56d5267a362c4591647a.jpg",
+    "static/media/bootstrap-icons.woff?": "/ML-Portfolio/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/ML-Portfolio/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/image.jpg": "/ML-Portfolio/static/media/image.1d4d50b6f89d9c40e712.jpg",
+    "static/media/Client1.jpg": "/ML-Portfolio/static/media/Client1.e4c519cc502f64c44344.jpg",
+    "static/media/Client2.jpg": "/ML-Portfolio/static/media/Client2.0d31523290390c26210c.jpg",
+    "static/media/Client4.jpg": "/ML-Portfolio/static/media/Client4.cca1bc0111b1ae181161.jpg",
+    "static/media/Client3.jpg": "/ML-Portfolio/static/media/Client3.24c4f4cb6ffe2ece63b1.jpg",
+    "static/media/Online learning platforms.jpg": "/ML-Portfolio/static/media/Online learning platforms.27fbe4e4a91487bacac1.jpg",
+    "index.html": "/ML-Portfolio/index.html",
+    "main.57b52261.css.map": "/ML-Portfolio/static/css/main.57b52261.css.map",
+    "main.0746fa31.js.map": "/ML-Portfolio/static/js/main.0746fa31.js.map",
+    "453.438d9e50.chunk.js.map": "/ML-Portfolio/static/js/453.438d9e50.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57b52261.css",
+    "static/js/main.0746fa31.js"
+  ]
+}
